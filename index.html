@@ -1,798 +1,1124 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <!-- SEO Meta -->
-<meta name="title" content="Bihari Kumar Rawat - Full Stack Developer" />
-<meta name="description" content="MERN Stack Developer | Portfolio | Projects | Resume" />
-
-<!-- Open Graph (LinkedIn, Facebook) -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Bihari Kumar Rawat - Full Stack Developer" />
-<meta property="og:description" content="Check my portfolio, projects and resume." />
-<meta property="og:image" content="https://res.cloudinary.com/dboqsv5va/image/upload/q_auto/f_auto/v1776273590/Bihari_Kumar_Rawat_t7wgva.jpg" />
-<meta property="og:url" content="https://res.cloudinary.com/dboqsv5va/image/upload/q_auto/f_auto/v1776273590/Bihari_Kumar_Rawat_t7wgva.jpg" />
-    <meta property="og:title" content="Bihari Kumar Rawat - Full Stack Developer" />
-  <meta property="og:description" content="MERN Stack Developer | Portfolio | Projects | Resume" />
-  <meta property="og:image" content="https://res.cloudinary.com/dboqsv5va/image/upload/q_auto/f_auto/v1776273590/Bihari_Kumar_Rawat_t7wgva.jpg" />
-  <meta property="og:url" content="https://bihari_kumar_rawat.com" />
-  <meta property="og:type" content="website" />
-
-<!-- Twitter (optional but good) -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Bihari Kumar Rawat Portfolio" />
-<meta name="twitter:description" content="Full Stack Developer MERN" />
-<meta name="twitter:image" content="https://res.cloudinary.com/dboqsv5va/image/upload/q_auto/f_auto/v1776273590/Bihari_Kumar_Rawat_t7wgva.jpg" />
-    <meta name="google-site-verification" content="b7CRUfcRg05H-5QSglV2MraGepQR1ie1glNWjzu2KaY" />
-    <title>Bihari Kumar Rawat - Full Stack Developer Portfolio</title>
-    <meta name="description" content="Bihari Kumar Rawat is a Full Stack Developer building modern web applications using MERN stack." />
-    <meta property="og:image" content="https://res.cloudinary.com/dboqsv5va/image/upload/q_auto/f_auto/v1776273590/Bihari_Kumar_Rawat_t7wgva.jpg" />
-    <meta name="google-site-verification" content="rCRTKoh2eNkct5AMkUZBeD73_VtaozfoKBc25uLj4ps" />
-
-    <!-- bootstrap css cdn link  -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
-
-    <!-- custom css file -->
-    <link rel="stylesheet" href="app.css" />
-
-    <!-- google font link -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet" />
-
-    <!-- bootstrap icon cdn link  -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css" />
-
-    <!-- for adding animation to website we have use AOS library 
-    AOS Library css file cdn link -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-    <!-- jquery cdn link  -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-</head>
-
-<body>
-    <!-- navbar starts -->
-    <nav id="navbar-top" class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
-        <div class="container-fluid px-5">
-            <a class="navbar-brand fw-bold fs-2" href="#" style="color: #3f396d">Portfolio</a>
-            <button class="nav-menu d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <i class="bi bi-menu-button-fill"></i>
-            </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav gap-4" style="font-size: 1.1rem">
-                    <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#service">Service</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portfolio">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#testimonial">Testimonials</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#blog">Blog</a>
-                    </li>
-                </ul>
-            </div>
-            <button class="c-btn ms-4 py-2 px-4 rounded-pill d-none d-md-block">Contact</button>
-        </div>
-    </nav>
-    <!-- navbar ends here -->
-
-    <!-- home section starts  -->
-    <section class="home pt-5 pb-5" id="home">
-        <div class="row justify-content-evenly align-middle">
-            <!-- here data-aos is used for adding aos animation  -->
-            <div class="col-10 col-md-6 text-center text-md-start" data-aos="slide-right">
-              <h2>
-  Hello! I Am <br />
-  <span class="c-orange">Bihari Kumar Rawat</span>
-</h2>
-                <p class="text-muted">
-                    I'm A Web Developer having Fresher of experience in expertise of
-                    creating website with fully responsive Also with backend part too.
-                </p>
-                <a href="https://www.linkedin.com/in/bihari-kumar-rawat-dev/" target="_blank">
-  <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
-    Connect on LinkedIn
-  </button>
-</a>
-                <a href="" class="link ms-4 d-none">See My Work</a>
-            </div>
-            <div class="col-10 col-md-4 d-none d-md-block">
-                <img src="bihari profile img 3.png" class="img-fluid" alt="Bihari Kumar Rawat Full Stack Developer India" />
-            </div>
-        </div>
-    </section>
-    <!-- home section ends here -->
-
-    <!-- expertise section starts -->
-    <section class="expertise mt-5" id="service">
-        <div class="heading text-center">
-            <small>My Expertise</small>
-            <h3>
-                Provide Wide Range of <br />
-                Digital Services
-            </h3>
-        </div>
-        <div class="row justify-content-evenly mt-5">
-            <div class="col-10 col-md-4" data-aos="fade-up">
-                <div class="service-card">
-                    <div class="img">
-                        <img src="service-icon1.png" class="w-25 img-fluid img" alt="" />
-                    </div>
-                    <div class="content mt-3">
-                        <h4>Web Design</h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum neces aibus minima veniam.
-                        </p>
-                        <a href="" class="link">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 col-10" data-aos="fade-up">
-                <div class="service-card">
-                    <div class="img">
-                        <img src="service-icon2.png" class="w-25 img-fluid img" alt="" />
-                    </div>
-                    <div class="content mt-3">
-                        <h4>Web Development</h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum neces aibus minima veniam.
-                        </p>
-                        <a href="" class="link">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 col-10" data-aos="fade-up">
-                <div class="service-card">
-                    <div class="img">
-                        <img src="service-icon3.png" class="w-25 img-fluid img" alt="" />
-                    </div>
-                    <div class="content mt-3">
-                        <h4>Debugging</h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum neces aibus minima veniam.
-                        </p>
-                        <a href="" class="link">Read More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- expertise section ends here -->
-
-    <!-- skill section starts -->
-    <section class="skill mt-5 py-5" id="about">
-        <div class="row justify-content-evenly">
-            <div class="col-10 col-md-5 skill-with-progress" data-aos="slide-right">
-                <div class="row justify-content-evenly">
-                    <div class="col-10 col-md-6">
-                        <div class="progress-card ms-3 ms-md-0">
-                            <div class="circular-progress html-css">
-                                <span class="progress-value html-progress">0%</span>
-                            </div>
-                            <br />
-                            <span class="text">HTML & CSS</span>
-                        </div>
-                    </div>
-                    <div class="col-10 col-md-6 mt-4 mt-md-0">
-                        <div class="progress-card ms-3 ms-md-0">
-                            <div class="circular-progress javascript">
-                                <span class="progress-value javascript-progress">0%</span>
-                            </div>
-                            <br />
-                            <span class="text">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="row justify-content-evenly mt-4">
-                    <div class="col-10 col-md-6">
-                        <div class="progress-card ms-3 ms-md-0">
-                            <div class="circular-progress php">
-                                <span class="progress-value php-progress">0%</span>
-                            </div>
-                            <br />
-                            <span class="text">NodeJS</span>
-                        </div>
-                    </div>
-                    <div class="col-10 col-md-6 mt-4 mt-md-0">
-                        <div class="progress-card ms-3  ms-md-0">
-                            <div class="circular-progress reactjs">
-                                <span class="progress-value reactjs-progress">0%</span>
-                            </div>
-                            <br>
-                            <span class="text">ReactJS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-10 col-md-5 skill-detail" data-aos="slide-left">
-                <div class="heading mt-5 mt-md-3">
-                    <small>My Skills</small>
-                    <h3>Beautiful & Unique Digital Experiences</h3>
-                    <p class="text-muted">
-                        Nostrum exercitationem ullam corporis suscipit laborioa nisi ut
-                        aliquid exrea commodi consequatur magni dolores aos qui ratione
-                        voluptatem nesciunt.
-                    </p>
-                    <p class="text-muted">
-                        Quia voluptas sit aspernatur aut odit aut fugit, sed ruiano
-                        consequntar magni dolores.
-                    </p>
-                    <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
-                        <!-- here download attribute is used for adding download functionality to button  -->
-                        <a href="bihari resume - Copy.docx" download="SampleCV"
-                            style="text-decoration: none;color: #fff;">Download CV</a>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- skill section end here -->
-
-    <!-- portfolio section starts here -->
-    <section class="portfolio" id="portfolio">
-        <div class="heading text-center pt-5">
-            <small>Creative Work</small>
-            <h3>Check My Portfolio</h3>
-        </div>
-
-        <div id="myBtnContainer" class="text-center mt-4">
-            <!-- here we will create custom attribute using data- for filtering -->
-            <button class="filter-item" data-filter="all">All</button>
-            <button class="filter-item" data-filter="game">Game</button>
-            <button class="filter-item" data-filter="webapp">Web App</button>
-            <button class="filter-item" data-filter="website">Website</button>
-            <button class="filter-item" data-filter="brand">Brand</button>
-        </div>
-        <div class="portfolio-body">
-            <div class="row justify-content-evenly px-4">
-                <div class="post col-md-4 game all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="2048game.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">2048 Game</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">Game</span><br />
-                            <a href="#" class="link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="post col-md-4 website all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="currency-converter.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">Converter App</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">Website</span><br />
-                            <a href="#" class="read-more-btn link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="post col-md-4 webapp all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="dictionary.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">Dictionary</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">WebApp</span><br />
-                            <a href="#" class="read-more-btn link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row justify-content-evenly mt-4 px-4">
-                <div class="post col-md-4 game all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="piceditor.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">PicEditor App</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">App</span><br />
-                            <a href="#" class="read-more-btn link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="post col-md-4 website all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="tictactoe.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">TicTacToe Game</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">Game</span><br />
-                            <a href="#" class="read-more-btn link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="post col-md-4 all col-10 mt-3 mt-md-0" data-aos="fade-up">
-                    <div class="card">
-                        <img src="lang-translator.png" class="card-img-top" alt="..." />
-                        <div class="card-body text-center">
-                            <h4 class="card-title">Lang Translator</h4>
-                            <span class="badge bg-secondary badge-pill">HTML&CSS</span>
-                            <span class="badge bg-secondary badge-pill">JavaScript</span>
-                            <span class="badge bg-secondary badge-pill mb-2">Web App</span><br />
-                            <a href="#" class="read-more-btn link">Read More</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- portfolio section ends here -->
-
-    <!-- testimonial section starts  -->
-    <section class="testimonial mt-5 pt-5" id="testimonial">
-        <div class="row justify-content-evenly">
-            <div class="col-md-4 col-10" data-aos="slide-right">
-                <img src="tastimonials-img.png" class="img-fluid" alt="" />
-            </div>
-            <div class="col-md-6 col-10 mt-5" data-aos="slide-left">
-                <div class="heading">
-                    <small>Testimonials</small>
-                    <h3>Happy Clients Feedback</h3>
-                    <!-- here we will use carousel element from bootstrap -->
-                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <div class="row justify-content-evenly">
-                                    <div class="col-2 text-center">
-                                        <i class="bi bi-quote"></i>
-                                    </div>
-                                    <div class="col-10">
-                                        <p class="text-muted">
-                                            “I think being able to come up with new ideas is what drives me each day
-                                             because it means we can continue surprising and delighting our customers.”
-                                            “Satisfaction lies in the effort, not in the attainment. Full effort is full victory.”
-                                        </p>
-                                        <h4>Allon Musk</h4>
-                                        <small class="fs-6 text-muted">CEO of Company</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <div class="row justify-content-evenly">
-                                    <div class="col-2 text-center">
-                                        <i class="bi bi-quote"></i>
-                                    </div>
-                                    <div class="col-10">
-                                        <p class="text-muted">
-                                            Pichai Sundararajan (born June 10, 1972[3][4][5]), better known as Sundar Pichai (/ˈsʊndɑːr pɪˈtʃaɪ/), is an Indian-born
-                                            American business executive.[6][7] He is the chief executive officer (CEO) of Alphabet Inc. and its subsidiary
-                                            Google.[8]
-                                        </p>
-                                        <h4>Sundar Pichai</h4>
-                                        <small class="fs-6 text-muted">CEO of Company</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <div class="row justify-content-evenly">
-                                    <div class="col-2 text-center">
-                                        <i class="bi bi-quote"></i>
-                                    </div>
-                                    <div class="col-10">
-                                        <p class="text-muted">
-                                            I am Bihari Kumar Rawat. I am from Sipaya Form,
-                                            Gopalganj(Bihar). I am a website designer and graphic,
-                                            designer. i am good good Communicator and Positive Thinker...
-                                            
-                            
-                                        </p>
-                                        <h4>Bihari Kumar Rawat</h4>
-                                        <small class="fs-6 text-muted">Employee of Company</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="nextprev-btn rounded-pill prev-btn" type="button"
-                            data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-                            <i class="bi bi-arrow-left-circle-fill prev"></i>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="nextprev-btn rounded-pill next-btn" type="button"
-                            data-bs-target="#carouselExampleControls" data-bs-slide="next">
-                            <i class="bi bi-arrow-right-circle-fill next"></i>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- testimonial ends here -->
-
-    <!-- blog section starts -->
-    <section class="blog mt-5 pb-5" id="blog">
-        <div class="heading text-center pt-5">
-            <small>Latest News</small>
-            <h3>Blog & Articles</h3>
-        </div>
-        <div class="row justify-content-evenly px-4 mt-4" data-aos="fade-up">
-            <div class="blogpost col-md-4 col-10 mt-2 mt-md-0 game all">
-                <div class="card">
-                    <img src="2048game.png" class="card-img-top rounded-4" alt="..." />
-                    <div class="card-body px-4">
-                        <small>By Bihari Kumar Rawat</small><span class="ms-3">20 -july - 2024</span>
-                        <h4 class="card-title">
-                            <a href="">Quis autem vea eum iure reprehenderit</a>
-                        </h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum nece aibus minima veniam.
-                        </p>
-                        <a href="#" class="read-more-btn link" data-bs-toggle="modal"
-                            data-bs-target="#exampleModal1">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <div class="blogpost col-md-4 col-10 mt-5 mt-md-0 website all">
-                <div class="card">
-                    <img src="currency-converter.png" class="card-img-top rounded-4" alt="..." />
-                    <div class="card-body px-4">
-                        <small>By Bihari Kumar Rawat</small><span class="ms-3">Mar 8,2022</span>
-                        <h4 class="card-title">
-                            <a href="">Quis autem vea eum iure reprehenderit</a>
-                        </h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum nece aibus minima veniam.
-                        </p>
-                        <a href="#" class="read-more-btn link" data-bs-toggle="modal"
-                            data-bs-target="#exampleModal2">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <div class="blogpost col-md-4 col-10 mt-5 mt-md-0 webapp all">
-                <div class="card">
-                    <img src="dictionary.png" class="card-img-top rounded-4" alt="..." />
-                    <div class="card-body px-4">
-                        <small>By BihariKumar Rawat</small><span class="ms-3">feb 8,2024</span>
-                        <h4 class="card-title">
-                            <a href="">Quis autem vea eum iure reprehenderit</a>
-                        </h4>
-                        <p class="text-muted">
-                            Dolor repellendus temporibus autem quibusdam officiis debitis
-                            rerum nece aibus minima veniam.
-                        </p>
-                        <a href="#" class="read-more-btn link" data-bs-toggle="modal"
-                            data-bs-target="#exampleModal3">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <!-- here we will make modals if Read more link is clicked the modal will popup -->
-            <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel"
-                aria-hidden="true">
-                <div class="modal-dialog">
-                    <div class="modal-content">
-
-                        <button type="button" class="btn-c rounded-pill" data-bs-dismiss="modal"><i
-                                class="bi bi-x-circle-fill"></i></button>
-
-                        <div class="modal-body px-4">
-                            <div class="img">
-                                <img src="2048game.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="content mt-3">
-                                <small>By Bihari Kumar Rawat</small><span class="text-muted ms-2">Nov 9, 2024</span>
-                                <h4 class="card-title mt-3">Quis autem vea eum iure reprehenderit</h4>
-                                <div class="social-links mt-4">
-                                    <a href="https://www.linkedin.com/in/bihari-kumar-rawat-dev/" target="_blank">
-  <button class="rounded-pill">
-    <i class="bi bi-linkedin"></i>
-  </button>
-</a>
-                                    <button href="" class="rounded-pill whatsapp">
-                                        <i class="bi bi-whatsapp"></i>
-                                    </button>
-                                    <button href="" class="rounded-pill behance">
-                                        <i class="bi bi-behance"></i>
-                                    </button>
-                                </div>
-                                <p class="text-muted mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                    Nullam tempor eros a tellus auctor, nec suscipit nunc dignissim. Ut suscipit gravida
-                                    augue sed elementum. Sed sed luctus nisl. Donec scelerisque nisi in sodales mattis.
-                                    Vestibulum suscipit odio ac enim blandit sollicitudin. Aliquam ultrices sem quis
-                                    urna placerat interdum. Etiam rutrum, quam sagittis tristique mollis, libero arcu
-                                    scelerisque erat, eget tincidunt eros diam quis nunc.</p>
-                            </div>
-                        </div>
-                        <div class="heading px-2">
-                            <h3 class="fs-3 ms-3">Leave A Comment</h3>
-                        </div>
-                        <div class="contact-form ms-3 mt-3 pb-4 px-2">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Name" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="email" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="E-mail" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Mobile No." />
-                            </div>
-                            <div class="mb-3">
-                                <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Message"
-                                    rows="5"></textarea>
-                            </div>
-                            <button class="c-btn h-btn mt-3 py-2 px-4 rounded-pill">
-                                Submit
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel"
-                aria-hidden="true">
-                <div class="modal-dialog">
-                    <div class="modal-content">
-
-                        <button type="button" class="btn-c rounded-pill" data-bs-dismiss="modal"><i
-                                class="bi bi-x-circle-fill"></i></button>
-
-                        <div class="modal-body px-4">
-                            <div class="img">
-                                <img src="currency-converter.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="content mt-3">
-                                <small>By Bihari Kumar Rawat</small><span class="text-muted ms-2 ms-md-0">dec,20,2024</span>
-                                <h4 class="card-title mt-3">Quis autem vea eum iure reprehenderit</h4>
-                                <div class="social-links mt-4">
-                                    <button href="" class="rounded-pill dribble">
-                                        <i class="bi bi-dribbble"></i>
-                                    </button>
-                                    <button href="" class="rounded-pill whatsapp">
-                                        <i class="bi bi-whatsapp"></i>
-                                    </button>
-                                    <button href="" class="rounded-pill behance">
-                                        <i class="bi bi-behance"></i>
-                                    </button>
-                                </div>
-                                <p class="text-muted mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                    Nullam tempor eros a tellus auctor, nec suscipit nunc dignissim. Ut suscipit gravida
-                                    augue sed elementum. Sed sed luctus nisl. Donec scelerisque nisi in sodales mattis.
-                                    Vestibulum suscipit odio ac enim blandit sollicitudin. Aliquam ultrices sem quis
-                                    urna placerat interdum. Etiam rutrum, quam sagittis tristique mollis, libero arcu
-                                    scelerisque erat, eget tincidunt eros diam quis nunc.</p>
-                            </div>
-                        </div>
-                        <div class="heading px-2">
-                            <h3 class="fs-3 ms-3">Leave A Comment</h3>
-                        </div>
-                        <div class="contact-form ms-3 mt-3 pb-4 px-2">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Name" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="email" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="E-mail" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Mobile No." />
-                            </div>
-                            <div class="mb-3">
-                                <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Message"
-                                    rows="5"></textarea>
-                            </div>
-                            <button class="c-btn h-btn mt-3 py-2 px-4 rounded-pill">
-                                Submit
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-            <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel"
-                aria-hidden="true">
-                <div class="modal-dialog">
-                    <div class="modal-content">
-
-                        <button type="button" class="btn-c rounded-pill" data-bs-dismiss="modal"><i
-                                class="bi bi-x-circle-fill"></i></button>
-
-                        <div class="modal-body px-4">
-                            <div class="img">
-                                <img src="dictionary.png" class="img-fluid" alt="">
-                            </div>
-                            <div class="content mt-3">
-                                <small>By Bihari Kumar Rawat</small><span class="text-muted ms-2 ms-md-0">apr 5, 2024</span>
-                                <h4 class="card-title mt-3">Quis autem vea eum iure reprehenderit</h4>
-                                <div class="social-links mt-4">
-                                    <button href="" class="rounded-pill dribble">
-                                        <i class="bi bi-dribbble"></i>
-                                    </button>
-                                    <button href="" class="rounded-pill whatsapp">
-                                        <i class="bi bi-whatsapp"></i>
-                                    </button>
-                                    <button href="" class="rounded-pill behance">
-                                        <i class="bi bi-behance"></i>
-                                    </button>
-                                </div>
-                                <p class="text-muted mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                                    Nullam tempor eros a tellus auctor, nec suscipit nunc dignissim. Ut suscipit gravida
-                                    augue sed elementum. Sed sed luctus nisl. Donec scelerisque nisi in sodales mattis.
-                                    Vestibulum suscipit odio ac enim blandit sollicitudin. Aliquam ultrices sem quis
-                                    urna placerat interdum. Etiam rutrum, quam sagittis tristique mollis, libero arcu
-                                    scelerisque erat, eget tincidunt eros diam quis nunc.</p>
-                            </div>
-                        </div>
-                        <div class="heading px-2">
-                            <h3 class="fs-3 ms-3">Leave A Comment</h3>
-                        </div>
-                        <div class="contact-form ms-3 mt-3 pb-4 px-2">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Name" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="email" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="E-mail" />
-                            </div>
-                            <div class="mb-3">
-                                <input type="text" class="form-control" id="exampleFormControlInput1"
-                                    placeholder="Mobile No." />
-                            </div>
-                            <div class="mb-3">
-                                <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Message"
-                                    rows="5"></textarea>
-                            </div>
-                            <button class="c-btn h-btn mt-3 py-2 px-4 rounded-pill">
-                                Submit
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- blog section ends here -->
-
-    <!-- contact section starts -->
-    <section class="contact py-5" id="contact">
-        <div class="heading text-center">
-            <small>Get in Touch</small>
-            <h3>Any Questions? Feel Free to Contact</h3>
-        </div>
-        <div class="row justify-content-evenly mt-5">
-            <div class="col-md-5 col-10 contact-details" data-aos="slide-right">
-                <div class="row justify-content-evenly">
-                    <div class="col-1">
-                        <i class="bi bi-geo-alt-fill"></i>
-                    </div>
-                    <div class="col-11">
-                        <p>Sipaya Form, Gopalganj,(Bihar) </p>
-                    </div>
-                </div>
-                <div class="row justify-content-evenly">
-                    <div class="col-1">
-                        <i class="bi bi-telephone-fill"></i>
-                    </div>
-                    <div class="col-11">
-                        <p>+91 9262645718</p>
-                    </div>
-                </div>
-                <div class="row justify-content-evenly">
-                    <div class="col-1">
-                        <i class="bi bi-send-fill"></i>
-                    </div>
-                    <div class="col-11">
-                        <p>biharikumarrawat123@gmail.com</p>
-                    </div>
-                </div>
-                <div class="row justify-content-evenly">
-                    <div class="col-1">
-                        <i class="bi bi-globe-americas"></i>
-                    </div>
-                    <div class="col-11">
-                        <p>codingbihari.com</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-5 col-10 mt-3 mt-md-0" data-aos="slide-left">
-                <div class="contact-form">
-                    <div class="mb-3">
-                        <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Name" />
-                    </div>
-                    <div class="mb-3">
-                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="E-mail" />
-                    </div>
-                    <div class="mb-3">
-                        <input type="text" class="form-control" id="exampleFormControlInput1"
-                            placeholder="Mobile No." />
-                    </div>
-                    <div class="mb-3">
-                        <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Message"
-                            rows="5"></textarea>
-                    </div>
-                    <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
-                        Submit
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- contact section ends here -->
-
-    <!-- now we will make back to top button when user click on it it will be redirected to top page  -->
-    <button type="button" class="btn btn-floating btn-lg rounded-pill" id="btn-back-to-top">
-        <i class="bi bi-arrow-up"></i>
-    </button>
-
-    <!-- footer section starts  -->
-    <footer class="text-center text-muted py-4">
-        <h3 class="text-white pt-4" data-aos="fade-up">Portfolio</h3>
-        <div class="link-group mt-5" data-aos="fade-up">
-            <a href="#home">Home</a>
-            <div class="vr"></div>
-            <a href="#about">About</a>
-            <div class="vr"></div>
-            <a href="#service">Service</a>
-            <div class="vr"></div>
-            <a href="#portfolio">Portfolio</a>
-            <div class="vr"></div>
-            <a href="#blog">Blog</a>
-            <div class="vr"></div>
-            <a href="#contact">Contact</a>
-        </div>
-        <div class="social-links mt-5" data-aos="fade-up">
-            <button href="" class="rounded-pill dribble">
-                <i class="bi bi-dribbble"></i>
-            </button>
-            <button href="" class="rounded-pill whatsapp">
-                <i class="bi bi-whatsapp"></i>
-            </button>
-            <button href="" class="rounded-pill behance">
-                <i class="bi bi-behance"></i>
-            </button>
-        </div>
-        <hr class="text-muted my-4" />
-
-        <p> No Copyright 2024 Portfolio | All Rights Reserved.</p>
-    </footer>
-    <!-- footer section ends here -->
-
-    <!-- bootstrap javascript cdn link  -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
-
-    <!-- AOS library javascript link  -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        // initializing AOS library
-        AOS.init({
-            duration: 1000,
-            offset: 50,
-        });
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Bihari Kumar Rawat | MERN Stack Developer in Gurugram</title>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta content="Bihari Kumar Rawat: MERN Stack and GIS developer in Gurugram. React, Node.js, MongoDB and QGIS skills, projects, journey, resume and contact." name="description"/>
+<meta content="Bihari Kumar Rawat" name="author"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<link href="https://portfolio-2025-dusky-two.vercel.app/" rel="canonical"/>
+<meta content="profile" property="og:type"/>
+<meta content="Bihari Kumar Rawat | MERN Stack Developer in Gurugram" property="og:title"/>
+<meta content="Bihari Kumar Rawat: MERN Stack and GIS developer in Gurugram. React, Node.js, MongoDB and QGIS skills, projects, journey, resume and contact." property="og:description"/>
+<meta content="https://portfolio-2025-dusky-two.vercel.app/" property="og:url"/>
+<meta content="https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-mern-stack-developer.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Bihari Kumar Rawat",
+          "jobTitle": "MERN Stack Developer",
+          "url": "https://portfolio-2025-dusky-two.vercel.app/",
+          "image": [
+            "https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-mern-stack-developer.jpg",
+            "https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-office.jpg",
+            "https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-garden.jpg",
+            "https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-park.jpg",
+            "https://portfolio-2025-dusky-two.vercel.app/images/bihari-kumar-rawat-city.jpg"
+          ],
+          "worksFor": { "@type": "Organization", "name": "Knowledge Spatial" },
+          "alumniOf": "Apollo Institute of Technology, Kanpur",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Gurugram",
+            "addressRegion": "Haryana",
+            "addressCountry": "IN"
+          },
+          "knowsAbout": [
+            "React",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "JavaScript",
+            "TypeScript",
+            "SvelteKit",
+            "MySQL",
+            "PostgreSQL",
+            "PostGIS",
+            "QGIS",
+            "GIS"
+          ],
+          "sameAs": [
+            "https://github.com/bihari-ux",
+            "https://www.linkedin.com/in/bihari-kumar-rawat-devp/",
+            "https://www.instagram.com/babu_brand_143/",
+            "https://www.facebook.com/biharikumar.rawat.3"
+          ]
+        }
+      }
     </script>
-    <!-- custom js file linking -->
-    <script src="script.js"></script>
-
+<link href="style.css" rel="stylesheet"/>
+<meta content="b7CRUfcRg05H-5QSglV2MraGepQR1ie1glNWjzu2KaY" name="google-site-verification"/><meta content="rCRTKoh2eNkct5AMkUZBeD73_VtaozfoKBc25uLj4ps" name="google-site-verification"/></head>
+<body>
+<nav>
+<b class="name">Bihari Kumar Rawat</b><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#demos">Demos</a><a href="#journey">Journey</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+</nav>
+<section class="hero" id="home">
+<div>
+<p class="tag">👋 Hi, I am</p>
+<h1 class="name">Bihari Kumar Rawat</h1>
+<h2>B.Tech CSE · <span id="type">MERN Stack Developer</span></h2>
+<p>
+          I build fast, responsive full-stack web apps with MongoDB, Express,
+          React and Node.js.
+        </p>
+<a class="btn fill" href="#projects">View Projects</a><a class="btn" href="#contact">Hire Me</a>
+<div class="soc">
+<a aria-label="GitHub" href="https://github.com/bihari-ux" rel="noopener" style="--b: #6e7681" target="_blank" title="GitHub"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 496 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg><span>GitHub</span></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/bihari-kumar-rawat-devp/" rel="noopener" style="--b: #0a66c2" target="_blank" title="LinkedIn"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg><span>LinkedIn</span></a><a aria-label="Instagram" href="https://www.instagram.com/babu_brand_143/" rel="noopener" style="--b: #d62976" target="_blank" title="Instagram"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><span>Instagram</span></a><a aria-label="Facebook" href="https://www.facebook.com/biharikumar.rawat.3" rel="noopener" style="--b: #1877f2" target="_blank" title="Facebook"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg><span>Facebook</span></a>
+</div>
+</div>
+<div class="ph">
+<div class="ring">
+<img alt="Bihari Kumar Rawat" src="images/bihari-kumar-rawat-mern-stack-developer.jpg"/>
+</div>
+<span class="f f1">⚛️ React</span><span class="f f2">🟢 Node.js</span><span class="f f4">🚂 Express.js</span><span class="f f3">🍃 MongoDB</span>
+</div>
+</section>
+<section aria-label="Languages and tools" data-p="home" id="strip">
+<div class="mq">
+<div>
+<span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>React.js</span><span>Next.js</span><span>Redux Toolkit</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>Docker</span><span>Git</span><span>SvelteKit</span><span>MySQL</span><span>GIS</span><span>QGIS</span><span>Bootstrap</span><span>MUI</span>
+</div>
+<div aria-hidden="true">
+<span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>React.js</span><span>Next.js</span><span>Redux Toolkit</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>Docker</span><span>Git</span><span>SvelteKit</span><span>MySQL</span><span>GIS</span><span>QGIS</span><span>Bootstrap</span><span>MUI</span>
+</div>
+</div>
+</section>
+<section data-p="home" id="doors">
+<h2>Explore my portfolio</h2>
+<div class="g">
+<a class="door" href="#about"><i>🙋</i><b>About</b><small>Who I am and my education</small></a><a class="door" href="#skills"><i>🧠</i><b>Skills</b><small>Tools and technologies</small></a><a class="door" href="#projects"><i>🚀</i><b>Projects</b><small>Major and minor projects</small></a><a class="door" href="#demos"><i>🕹️</i><b>Live Demos</b><small>Try working mini apps</small></a><a class="door" href="#journey"><i>🧭</i><b>Journey</b><small>School to developer</small></a><a class="door" href="#resume"><i>📄</i><b>Resume</b><small>Experience, skills, education</small></a><a class="door" href="#contact"><i>📬</i><b>Contact</b><small>Email and phone</small></a>
+</div>
+</section>
+<section data-p="home" id="glance">
+<h2>At a glance</h2>
+<div class="g four">
+<article>
+<b class="big" data-n="1+">1+</b>
+<p>Year of hands-on experience</p>
+</article>
+<article>
+<b class="big" data-n="5">5</b>
+<p>Projects on my resume</p>
+</article>
+<article>
+<b class="big" data-n="3">3</b>
+<p>Companies worked with</p>
+</article>
+<article>
+<b class="big" data-n="7.5">7.5</b>
+<p>B.Tech CGPA</p>
+</article>
+</div>
+</section>
+<section data-p="home" id="intro">
+<h2>About me</h2>
+<div class="row">
+<div><img alt="Bihari Kumar Rawat" class="art me" data-me=""/></div>
+<div>
+<h3>Developer, learner, problem solver</h3>
+<p>
+            I am Bihari Kumar Rawat, a MERN Stack Developer at Knowledge
+            Spatial, based in Gurugram. I build and deploy web applications,
+            from REST APIs and databases to the React screens people use.
+          </p>
+<a class="btn fill" href="#about">More about me</a>
+<a class="btn" href="#contact">Contact me</a>
+</div>
+</div>
+</section>
+<section data-p="home" id="exp">
+<h2>My journey</h2>
+<div class="tline">
+<details class="acc job" data-t="work" open="">
+<summary>🛰️ MERN Stack Developer</summary>
+<b>Knowledge Spatial · Gurugram · Full-time</b><br/><small>Jan 2026 – Present</small>
+<ul>
+<li>MERN and GIS-based applications for Army projects</li>
+<li>React.js, Node.js, Express.js, MongoDB, PostgreSQL/PostGIS</li>
+<li>Interactive map-based solutions</li>
+</ul>
+</details>
+<details class="acc job" data-t="work">
+<summary>🗺️ Software Engineer Intern</summary>
+<b>Knowledge Spatial · Gurugram</b><br/><small>Jul 2025 – Dec 2025</small>
+<ul>
+<li>MERN and GIS technologies</li>
+<li>Map-based features</li>
+</ul>
+</details>
+<details class="acc job" data-t="work">
+<summary>🧩 MERN Stack Developer</summary>
+<b>Kushel Digi Solutions · Noida Sector 63 · Full-time</b><br/><small>Mar 2025 – Jun 2025</small>
+<ul>
+<li>Custom GrapesJS drag-and-drop web page editor</li>
+<li>Reusable components, custom blocks and responsive styling</li>
+</ul>
+</details>
+</div>
+<a class="btn" href="#journey">Full journey</a>
+</section>
+<section data-p="home" id="tech">
+<h2>My tech stack</h2>
+<div class="g">
+<article>
+<b class="n">💻 Languages</b>
+<div class="c tech">
+<span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span>
+</div>
+</article>
+<article>
+<b class="n">⚛️ Frontend</b>
+<div class="c tech">
+<span>React.js</span><span>Next.js</span><span>SvelteKit</span><span>Redux Toolkit</span>
+</div>
+</article>
+<article>
+<b class="n">🎨 CSS &amp; UI libraries</b>
+<div class="c tech">
+<span>Tailwind CSS</span><span>Bootstrap</span><span>MUI</span>
+</div>
+</article>
+<article>
+<b class="n">⚙️ Backend</b>
+<div class="c tech"><span>Node.js</span><span>Express.js</span></div>
+</article>
+<article>
+<b class="n">🗄️ Databases</b>
+<div class="c tech">
+<span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span><span>PostGIS</span>
+</div>
+</article>
+<article>
+<b class="n">🗺️ GIS technology</b>
+<div class="c tech">
+<span>GIS</span><span>QGIS</span><span>PostGIS</span><span>Map-based applications</span>
+</div>
+</article>
+<article>
+<b class="n">🛠️ Tools</b>
+<div class="c tech">
+<span>Git</span><span>GitHub</span><span>Docker</span><span>Cloudinary</span>
+</div>
+</article>
+</div>
+</section>
+<section data-p="home" id="work">
+<h2>What I do</h2>
+<div class="row">
+<div>
+<svg aria-hidden="true" class="art" viewbox="0 0 400 260">
+<rect fill="#0d1428" height="260" rx="20" width="400"></rect>
+<circle cx="330" cy="50" fill="#5eead4" opacity=".18" r="90"></circle>
+<rect fill="#161e38" height="170" rx="12" stroke="#5eead4" stroke-width="3" width="240" x="40" y="40"></rect>
+<rect fill="#5eead4" height="10" rx="5.0" width="90" x="60" y="62"></rect>
+<rect fill="#161e38" height="90" rx="12" stroke="#a78bfa" stroke-width="3" width="90" x="60" y="90"></rect>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="90" x="170" y="100"></rect>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="70" x="170" y="125"></rect>
+<rect fill="#f472b6" height="22" rx="11.0" width="60" x="170" y="155"></rect>
+<rect fill="#161e38" height="145" rx="12" stroke="#f472b6" stroke-width="3" width="80" x="270" y="90"></rect>
+<rect fill="#5eead4" height="10" rx="5.0" width="50" x="285" y="110"></rect>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="50" x="285" y="135"></rect>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="35" x="285" y="160"></rect>
+</svg>
+</div>
+<div>
+<h3>Frontend Development</h3>
+<p>Clean interfaces that work on every screen size.</p>
+<ul>
+<li>React.js and Next.js</li>
+<li>Redux Toolkit and Redux-Saga</li>
+<li>Tailwind CSS, MUI and Bootstrap</li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div>
+<svg aria-hidden="true" class="art" viewbox="0 0 400 260">
+<rect fill="#0d1428" height="260" rx="20" width="400"></rect>
+<circle cx="330" cy="50" fill="#a78bfa" opacity=".18" r="90"></circle>
+<rect fill="#161e38" height="50" rx="12" stroke="#a78bfa" stroke-width="3" width="200" x="100" y="35"></rect>
+<circle cx="128" cy="60" fill="#4ade80" r="7"></circle>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="110" x="160" y="55"></rect>
+<rect fill="#161e38" height="50" rx="12" stroke="#a78bfa" stroke-width="3" width="200" x="100" y="105"></rect>
+<circle cx="128" cy="130" fill="#4ade80" r="7"></circle>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="110" x="160" y="125"></rect>
+<rect fill="#161e38" height="50" rx="12" stroke="#a78bfa" stroke-width="3" width="200" x="100" y="175"></rect>
+<circle cx="128" cy="200" fill="#4ade80" r="7"></circle>
+<rect fill="#9aa6c3" height="10" rx="5.0" width="110" x="160" y="195"></rect>
+</svg>
+</div>
+<div>
+<h3>Backend and APIs</h3>
+<p>Server logic that is organised and secure.</p>
+<ul>
+<li>REST APIs with Express</li>
+<li>JWT authentication and OAuth 2.0</li>
+<li>Nodemailer and MVC architecture</li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div>
+<svg aria-hidden="true" class="art" viewbox="0 0 400 260">
+<rect fill="#0d1428" height="260" rx="20" width="400"></rect>
+<circle cx="330" cy="50" fill="#fbbf24" opacity=".18" r="90"></circle>
+<path d="M60 80v110c0 36 120 36 120 0V80" fill="#161e38" stroke="#fbbf24" stroke-width="3"></path>
+<ellipse cx="120" cy="80" fill="#27314f" rx="60" ry="22" stroke="#fbbf24" stroke-width="3"></ellipse>
+<path d="M220 80v110c0 36 120 36 120 0V80" fill="#161e38" stroke="#fbbf24" stroke-width="3"></path>
+<ellipse cx="280" cy="80" fill="#27314f" rx="60" ry="22" stroke="#fbbf24" stroke-width="3"></ellipse>
+<path d="M180 135h40" stroke="#5eead4" stroke-dasharray="8 6" stroke-width="6"></path>
+</svg>
+</div>
+<div>
+<h3>Database Design</h3>
+<p>Data that is structured around how the app uses it.</p>
+<ul>
+<li>MongoDB and PostgreSQL</li>
+<li>Data management</li>
+<li>Performance optimisation</li>
+</ul>
+</div>
+</div>
+</section>
+<section data-p="home" id="how">
+<h2>How I work</h2>
+<div class="g four">
+<article>
+<b class="big">01</b><b class="n">Understand</b>
+<p>Find out what the user really needs.</p>
+</article>
+<article>
+<b class="big">02</b><b class="n">Design</b>
+<p>Plan screens, routes and data models.</p>
+</article>
+<article>
+<b class="big">03</b><b class="n">Build</b>
+<p>Develop in small, testable pieces with Git.</p>
+</article>
+<article>
+<b class="big">04</b><b class="n">Improve</b>
+<p>Test, fix, speed up and deploy.</p>
+</article>
+</div>
+</section>
+<section data-p="home" id="feat">
+<h2>Featured projects</h2>
+<div class="g">
+<article data-k="major">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#5eead4" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#5eead4" opacity=".18" r="55"></circle>
+<rect fill="#5eead4" height="86" opacity=".2" rx="12" stroke="#5eead4" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🛒
+            </text></svg><b class="n">ShopSphere</b>
+<p>E-commerce web application.</p>
+<div class="c">
+<span>React.js</span><span>Redux Toolkit</span><span>Redux-Saga</span><span>Swiper</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>React.js, Redux Toolkit and Redux-Saga state management</li>
+<li>
+                React Router navigation and optimised product listings with
+                DataTables
+              </li>
+<li>REST API integration and Swiper UI components</li>
+</ul>
+</details>
+</article>
+<article data-k="major">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#f472b6" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#f472b6" opacity=".18" r="55"></circle>
+<rect fill="#f472b6" height="86" opacity=".2" rx="12" stroke="#f472b6" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🧸
+            </text></svg><b class="n">BabyCare</b>
+<p>Kidz School web application built with the MERN stack.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Efficient data management and communication</li>
+<li>Optimised large data listings</li>
+<li>REST APIs with real-time updates</li>
+</ul>
+</details>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#60a5fa" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#60a5fa" opacity=".18" r="55"></circle>
+<rect fill="#60a5fa" height="86" opacity=".2" rx="12" stroke="#60a5fa" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              ⛅
+            </text></svg><b class="n">Weather App</b>
+<p>Weather app with real-time updates and responsive UI.</p>
+<div class="c"><span>React.js</span><span>Weather API</span></div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Weather API data</li>
+<li>Real-time updates</li>
+<li>Responsive layout</li>
+</ul>
+</details>
+<a class="btn" href="https://weatherapp-one-iota.vercel.app/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#4ade80" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#4ade80" opacity=".18" r="55"></circle>
+<rect fill="#4ade80" height="86" opacity=".2" rx="12" stroke="#4ade80" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🥦
+            </text></svg><b class="n">GreenCart</b>
+<p>Online shopping and delivery web application.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Full MERN stack</li>
+<li>Shopping and delivery flow</li>
+</ul>
+</details>
+<a class="btn" href="https://greencart-frontend-neon.vercel.app/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#fbbf24" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#fbbf24" opacity=".18" r="55"></circle>
+<rect fill="#fbbf24" height="86" opacity=".2" rx="12" stroke="#fbbf24" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              ✈️
+            </text></svg><b class="n">Wanderlust</b>
+<p>Travel booking web application with a modern UI.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Full MERN stack</li>
+<li>Travel booking flow</li>
+</ul>
+</details>
+<a class="btn" href="https://wonderlust-1p95.onrender.com/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+</div>
+<a class="btn" href="#projects">All projects</a>
+<h2 style="margin-top: 40px">Mini apps you can try here</h2>
+<div class="g">
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#4ade80" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#4ade80" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="M95 35h18l16 48h62l14-36h-85"></path>
+<circle cx="135" cy="102" r="6"></circle>
+<circle cx="185" cy="102" r="6"></circle>
+</g></svg><b class="n">Shopping Cart</b>
+<p>Search items, add to cart and see the total.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#5eead4" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#5eead4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="M80 95 130 35 215 55 190 105Z"></path>
+<circle cx="80" cy="95" r="6"></circle>
+<circle cx="130" cy="35" r="6"></circle>
+<circle cx="215" cy="55" r="6"></circle>
+<circle cx="190" cy="105" r="6"></circle>
+</g></svg><b class="n">Map Measure</b>
+<p>Drop points and get distance, perimeter and area.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#a78bfa" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#a78bfa" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<rect height="85" rx="7" width="50" x="65" y="25"></rect>
+<rect height="85" rx="7" width="50" x="125" y="25"></rect>
+<rect height="85" rx="7" width="50" x="185" y="25"></rect>
+<path d="M75 45h30M75 60h30M135 45h30M195 45h30M195 60h30"></path>
+</g></svg><b class="n">Kanban Board</b>
+<p>Add cards and move them across stages.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#60a5fa" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#60a5fa" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="m90 40 8 8 14-16M90 72l8 8 14-16M135 40h80M135 72h80M135 100h55"></path>
+<rect height="16" rx="7" width="16" x="91" y="92"></rect>
+</g></svg><b class="n">Task Manager</b>
+<p>Add, complete and remove tasks.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#fbbf24" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#fbbf24" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="M115 22h70v88l-12-8-12 8-11-8-12 8-11-8-12 8zM132 45h36M132 65h36M132 82h20"></path>
+</g></svg><b class="n">Bill Splitter</b>
+<p>Split a bill equally between people.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+<article>
+<svg aria-hidden="true" role="img" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="260" cy="15" fill="#f472b6" opacity=".2" r="65"></circle>
+<g fill="none" stroke="#f472b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<circle cx="150" cy="65" r="45"></circle>
+<path d="M135 52c2-20 32-18 30 0-1 12-15 11-15 25M150 94v1"></path>
+</g></svg><b class="n">MERN Quiz</b>
+<p>A short quiz on the MERN stack.</p>
+<a class="btn" href="#demos">Try it</a>
+</article>
+</div>
+</section>
+<section data-p="home" id="faq">
+<h2>Questions</h2>
+<details class="acc">
+<summary>What is the MERN stack?</summary>
+<p>
+          MongoDB, Express, React and Node.js: one language, JavaScript, from
+          database queries to the screen.
+        </p>
+</details>
+<details class="acc">
+<summary>What kind of work am I looking for?</summary>
+<p>Internships and full-time roles in web development.</p>
+</details>
+<details class="acc">
+<summary>How can you reach me?</summary>
+<p>Email biharikumarrawat123@gmail.com or call +91 92626 45718.</p>
+</details>
+</section>
+<section data-p="home" id="gallery">
+<h2>Gallery</h2>
+<div class="gal">
+<figure>
+<button aria-label="Enlarge photo: At work" class="shot" type="button">
+<img alt="Bihari Kumar Rawat, MERN Stack Developer, working on a laptop at the office" data-file="bihari-kumar-rawat-office.jpg" src="images/bihari-kumar-rawat-office.jpg"/>
+</button>
+<figcaption>At work</figcaption>
+</figure>
+<figure>
+<button aria-label="Enlarge photo: Outdoors" class="shot" type="button">
+<img alt="Bihari Kumar Rawat standing in a garden in a white checked shirt" data-file="bihari-kumar-rawat-garden.jpg" src="images/bihari-kumar-rawat-garden.jpg"/>
+</button>
+<figcaption>Outdoors</figcaption>
+</figure>
+<figure>
+<button aria-label="Enlarge photo: Weekend" class="shot" type="button">
+<img alt="Bihari Kumar Rawat sitting on the grass in a park" data-file="bihari-kumar-rawat-park.jpg" src="images/bihari-kumar-rawat-park.jpg"/>
+</button>
+<figcaption>Weekend</figcaption>
+</figure>
+<figure>
+<button aria-label="Enlarge photo: Around town" class="shot" type="button">
+<img alt="Bihari Kumar Rawat in a green shirt and sunglasses walking in a mall" data-file="bihari-kumar-rawat-city.jpg" src="images/bihari-kumar-rawat-city.jpg"/>
+</button>
+<figcaption>Around town</figcaption>
+</figure>
+</div>
+</section>
+<section data-p="home" id="cta">
+<h2>Get in touch</h2>
+<form class="cf">
+<h3>Send me a message</h3>
+<label for="h-name">Name</label><input autocomplete="name" id="h-name" maxlength="60" name="name" required=""/><label for="h-phone">Phone</label><input autocomplete="tel" id="h-phone" name="phone" pattern="[0-9+ ]{10,15}" required="" title="10 to 15 digits" type="tel"/><label for="h-email">Email</label><input autocomplete="email" id="h-email" name="email" required="" type="email"/><label for="h-msg">Message</label><textarea id="h-msg" maxlength="500" name="msg" rows="3"></textarea>
+<div>
+<a class="btn fill wa" href="https://wa.me/919262645718" rel="noopener" target="_blank">Send on WhatsApp</a>
+<a class="btn gm" href="https://mail.google.com/mail/?view=cm&amp;to=biharikumarrawat123@gmail.com" rel="noopener" target="_blank">Send by Gmail</a>
+</div>
+<small>Your app opens with the message filled in. Press Send there to
+          deliver it.</small>
+</form>
+</section>
+<section id="about">
+<h2>About &amp; Education</h2>
+<div class="g">
+<article>
+<b class="n">About me</b>
+<p>
+            MERN Stack Developer at Knowledge Spatial, building web and GIS
+            map-based applications with React, Node.js, Express, MongoDB and
+            PostgreSQL.
+          </p>
+</article>
+<article>
+<b class="n">B.Tech, Computer Science (2020 – 2024)</b>
+<p>Apollo Institute of Technology, Kanpur · AKTU<br/>CGPA 7.5</p>
+</article>
+</div>
+<a class="btn" href="#journey">See my journey</a>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="g">
+<article>
+<b class="n">Languages</b>
+<div class="c">
+<span>JavaScript (ES6+)</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span>
+</div>
+</article>
+<article>
+<b class="n">Frontend</b>
+<div class="c">
+<span>React.js</span><span>Next.js</span><span>Redux Toolkit</span><span>Redux-Saga</span><span>React Router</span><span>Tailwind CSS</span><span>MUI</span><span>Bootstrap</span><span>EJS</span><span>Framer Motion</span><span>SvelteKit</span>
+</div>
+</article>
+<article>
+<b class="n">Backend</b>
+<div class="c">
+<span>Node.js</span><span>Express.js</span><span>JWT Authentication</span><span>Nodemailer</span><span>MVC Architecture</span>
+</div>
+</article>
+<article>
+<b class="n">Databases</b>
+<div class="c">
+<span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>PostGIS</span>
+</div>
+</article>
+<article>
+<b class="n">Storage &amp; Media</b>
+<div class="c"><span>Cloudinary</span><span>Multer</span></div>
+</article>
+<article>
+<b class="n">Architecture</b>
+<div class="c">
+<span>SaaS</span><span>CMS</span><span>Admin Panels</span><span>RESTful API Design</span>
+</div>
+</article>
+<article>
+<b class="n">Integrations</b>
+<div class="c">
+<span>OAuth 2.0</span><span>Third-Party REST APIs</span>
+</div>
+</article>
+<article>
+<b class="n">Tools &amp; Deployment</b>
+<div class="c">
+<span>Git/GitHub</span><span>Docker</span><span>Vercel</span><span>Netlify</span><span>Render</span><span>Hostinger</span><span>Railway</span>
+</div>
+</article>
+<article>
+<b class="n">GIS</b>
+<div class="c tech">
+<span>GIS</span><span>QGIS</span><span>PostGIS</span><span>Map-based applications</span>
+</div>
+</article>
+</div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="filters">
+<button class="btn fill" data-f="all" type="button">All</button><button class="btn" data-f="major" type="button">Major</button><button class="btn" data-f="minor" type="button">Minor</button>
+</div>
+<div class="g">
+<article data-k="major">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#5eead4" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#5eead4" opacity=".18" r="55"></circle>
+<rect fill="#5eead4" height="86" opacity=".2" rx="12" stroke="#5eead4" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🛒
+            </text></svg><b class="n">ShopSphere</b>
+<p>E-commerce web application.</p>
+<div class="c">
+<span>React.js</span><span>Redux Toolkit</span><span>Redux-Saga</span><span>Swiper</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>React.js, Redux Toolkit and Redux-Saga state management</li>
+<li>
+                React Router navigation and optimised product listings with
+                DataTables
+              </li>
+<li>REST API integration and Swiper UI components</li>
+</ul>
+</details>
+</article>
+<article data-k="major">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#f472b6" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#f472b6" opacity=".18" r="55"></circle>
+<rect fill="#f472b6" height="86" opacity=".2" rx="12" stroke="#f472b6" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🧸
+            </text></svg><b class="n">BabyCare</b>
+<p>Kidz School web application built with the MERN stack.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Efficient data management and communication</li>
+<li>Optimised large data listings</li>
+<li>REST APIs with real-time updates</li>
+</ul>
+</details>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#60a5fa" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#60a5fa" opacity=".18" r="55"></circle>
+<rect fill="#60a5fa" height="86" opacity=".2" rx="12" stroke="#60a5fa" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              ⛅
+            </text></svg><b class="n">Weather App</b>
+<p>Weather app with real-time updates and responsive UI.</p>
+<div class="c"><span>React.js</span><span>Weather API</span></div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Weather API data</li>
+<li>Real-time updates</li>
+<li>Responsive layout</li>
+</ul>
+</details>
+<a class="btn" href="https://weatherapp-one-iota.vercel.app/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#4ade80" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#4ade80" opacity=".18" r="55"></circle>
+<rect fill="#4ade80" height="86" opacity=".2" rx="12" stroke="#4ade80" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              🥦
+            </text></svg><b class="n">GreenCart</b>
+<p>Online shopping and delivery web application.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Full MERN stack</li>
+<li>Shopping and delivery flow</li>
+</ul>
+</details>
+<a class="btn" href="https://greencart-frontend-neon.vercel.app/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+<article data-k="minor">
+<svg aria-hidden="true" style="width: 100%; border-radius: 10px; margin-bottom: 12px" viewbox="0 0 300 130">
+<rect fill="#06101f" height="130" width="300"></rect>
+<circle cx="250" cy="20" fill="#fbbf24" opacity=".25" r="70"></circle>
+<circle cx="30" cy="130" fill="#fbbf24" opacity=".18" r="55"></circle>
+<rect fill="#fbbf24" height="86" opacity=".2" rx="12" stroke="#fbbf24" width="130" x="85" y="22"></rect>
+<text font-size="42" text-anchor="middle" x="150" y="80">
+              ✈️
+            </text></svg><b class="n">Wanderlust</b>
+<p>Travel booking web application with a modern UI.</p>
+<div class="c">
+<span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+</div>
+<details>
+<summary>Show features</summary>
+<ul>
+<li>Full MERN stack</li>
+<li>Travel booking flow</li>
+</ul>
+</details>
+<a class="btn" href="https://wonderlust-1p95.onrender.com/" rel="noopener" target="_blank">Live demo ↗</a>
+</article>
+<article data-k="minor"><img alt="2048 Game project by Bihari Kumar Rawat" loading="lazy" src="images/2048game.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">2048 Game</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article><article data-k="minor"><img alt="Currency Converter project by Bihari Kumar Rawat" loading="lazy" src="images/currency-converter.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">Currency Converter</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article><article data-k="minor"><img alt="Dictionary project by Bihari Kumar Rawat" loading="lazy" src="images/dictionary.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">Dictionary</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article><article data-k="minor"><img alt="PicEditor App project by Bihari Kumar Rawat" loading="lazy" src="images/piceditor.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">PicEditor App</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article><article data-k="minor"><img alt="Tic Tac Toe project by Bihari Kumar Rawat" loading="lazy" src="images/tictactoe.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">Tic Tac Toe</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article><article data-k="minor"><img alt="Language Translator project by Bihari Kumar Rawat" loading="lazy" src="images/lang-translator.png" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px"/><b class="n">Language Translator</b><div class="c"><span>HTML &amp; CSS</span><span>JavaScript</span></div></article></div>
+<a class="btn" href="https://github.com/bihari-ux?tab=repositories" rel="noopener" target="_blank">More on GitHub ↗</a>
+</section>
+<section id="demos">
+<h2>Live working demos</h2>
+<p>
+        Click a project to open it and try it. Data stays only until you reload.
+      </p>
+<br/>
+<details class="acc" open="">
+<summary>🛒 Shopping Cart</summary>
+<input aria-label="Search items" id="ss" placeholder="Search items"/>
+<div class="g mini" id="shop"></div>
+<div id="cart"></div>
+<p class="out" id="total" role="status"></p>
+</details>
+<details class="acc" open="">
+<summary>🗺️ Map Measure (GIS style)</summary>
+<p>Tap the grid to drop points. 1 square = 1 km.</p>
+<svg aria-label="Measuring grid" id="map" role="img" viewbox="0 0 400 240"></svg>
+<p class="out" id="mo" role="status"></p>
+<button class="btn" id="mu" type="button">Undo</button><button class="btn" id="mc" type="button">Clear</button>
+</details>
+<details class="acc">
+<summary>📋 Kanban Board</summary>
+<form id="kf">
+<input aria-label="New card" id="ki" maxlength="60" placeholder="New card" required=""/><button class="btn fill">Add card</button>
+</form>
+<p>Move cards with the arrows.</p>
+<div class="kan" id="kan"></div>
+</details>
+<details class="acc" open="">
+<summary>✅ Task Manager</summary>
+<form id="tf">
+<input aria-label="New task" id="ti" maxlength="80" placeholder="New task" required=""/><button class="btn fill">Add</button>
+</form>
+<ul id="tl"></ul>
+<p id="tc">No tasks yet.</p>
+</details>
+<details class="acc">
+<summary>🧮 Calculator</summary>
+<input aria-label="First number" id="c1" type="number" value="12"/><select aria-label="Operator" id="op">
+<option>+</option>
+<option>-</option>
+<option>×</option>
+<option>÷</option></select><input aria-label="Second number" id="c2" type="number" value="4"/>
+<p class="out" id="co"></p>
+</details>
+<details class="acc">
+<summary>💸 Bill Splitter</summary>
+<label>Total ₹ <input id="bt" min="0" type="number" value="1200"/></label><label>People <input id="bp" min="1" step="1" type="number" value="4"/></label>
+<p class="out" id="bo"></p>
+</details>
+<details class="acc">
+<summary>❓ MERN Quiz</summary>
+<div id="qz"></div>
+</details>
+</section>
+<section id="journey">
+<h2>My Journey</h2>
+<p>From school to software developer. Tap a step to open it.</p>
+<div class="filters">
+<button class="btn fill" data-j="all" type="button">All</button><button class="btn" data-j="work" type="button">Work</button><button class="btn" data-j="edu" type="button">Education</button>
+</div>
+<div class="tline">
+<details class="acc job" data-t="work" open="">
+<summary>🛰️ MERN Stack Developer</summary>
+<b>Knowledge Spatial · Gurugram · Full-time</b><br/><small>Jan 2026 – Present</small>
+<ul>
+<li>MERN and GIS-based applications for Army projects</li>
+<li>React.js, Node.js, Express.js, MongoDB, PostgreSQL/PostGIS</li>
+<li>Interactive map-based solutions</li>
+</ul>
+</details>
+<details class="acc job" data-t="work" open="">
+<summary>🗺️ Software Engineer Intern</summary>
+<b>Knowledge Spatial · Gurugram</b><br/><small>Jul 2025 – Dec 2025</small>
+<ul>
+<li>MERN and GIS technologies</li>
+<li>Map-based features</li>
+</ul>
+</details>
+<details class="acc job" data-t="work" open="">
+<summary>🧩 MERN Stack Developer</summary>
+<b>Kushel Digi Solutions · Noida Sector 63 · Full-time</b><br/><small>Mar 2025 – Jun 2025</small>
+<ul>
+<li>Custom GrapesJS drag-and-drop web page editor</li>
+<li>Reusable components, custom blocks and responsive styling</li>
+</ul>
+</details>
+<details class="acc job" data-t="work" open="">
+<summary>📚 MERN Stack Trainee</summary>
+<b>S.O Infotech Private Limited</b><br/><small>Dec 2024 – May 2025</small>
+<ul>
+<li>MERN training and hands-on development</li>
+<li>Full-stack applications and REST APIs</li>
+</ul>
+</details>
+<details class="acc job" data-t="work" open="">
+<summary>🌱 Node.js Full Stack Intern</summary>
+<b>S.O Infotech (P) Ltd · Noida</b><br/><small>Aug 2024 – Feb 2025</small>
+<ul>
+<li>Node.js full-stack internship</li>
+</ul>
+</details>
+<details class="acc job" data-t="edu" open="">
+<summary>🎓 B.Tech, Computer Science</summary>
+<b>Apollo Institute of Technology, Kanpur · AKTU · CGPA 7.5</b><br/><small>Aug 2020 – Aug 2024</small>
+<ul>
+<li>Coding and programming, web development, technical events</li>
+<li>MERN projects with REST APIs and responsive UI</li>
+</ul>
+</details>
+<details class="acc job" data-t="edu" open="">
+<summary>🏫 Intermediate, Science (PCM)</summary>
+<b>Srikant Babu Bindu Singh Higher Senior Secondary School · 60%</b><br/><small>Mar 2017 – Mar 2019</small>
+<ul>
+<li>
+              Science and technical activities, project work, sports and
+              cultural activities
+            </li>
+</ul>
+</details>
+</div>
+</section>
+<section id="resume">
+<h2>Resume</h2><p><a class="btn fill" download="" href="Bihari-Kumar-Rawat-Resume.pdf">Download CV (PDF)</a></p>
+<div class="filters">
+<button class="btn fill" id="openall" type="button">Open all</button><button class="btn" id="closeall" type="button">Close all</button>
+</div>
+<div class="paper">
+<header>
+<img alt="Bihari Kumar Rawat" data-me=""/>
+<div>
+<h3>BIHARI KUMAR RAWAT</h3>
+<b>MERN Stack Developer</b>
+<p>
+              Gurugram, 122022, Haryana · +91 92626 45718 ·
+              biharikumarrawat123@gmail.com
+            </p>
+<p>
+<a class="" href="https://www.linkedin.com/in/bihari-kumar-rawat-devp/" rel="noopener" target="_blank">LinkedIn</a>
+              ·
+              <a class="" href="https://github.com/bihari-ux?tab=repositories" rel="noopener" target="_blank">GitHub</a>
+              ·
+              <a class="" href="https://portfolio-2025-dusky-two.vercel.app/" rel="noopener" target="_blank">Website</a>
+</p>
+</div>
+</header>
+<details class="rs" open="">
+<summary>Summary</summary>
+<p>
+            Full-Stack MERN Developer with 1+ year of hands-on experience
+            building and deploying scalable web applications, including
+            production systems for a defense-sector (Army) client. Proficient in
+            Node.js, Express.js, MongoDB and React.js, with REST APIs, JWT
+            authentication and performance optimisation.
+          </p>
+</details>
+<details class="rs" open="">
+<summary>Work experience</summary>
+<p>
+<b>MERN Stack Developer</b> · Knowledge Spatial · Gurugram ·
+            Full-time<br/><small>Jan 2026 – Present</small>
+</p>
+<ul>
+<li>MERN and GIS-based applications for Army projects</li>
+<li>React.js, Node.js, Express.js, MongoDB, PostgreSQL/PostGIS</li>
+<li>Interactive map-based solutions</li>
+</ul>
+<p>
+<b>Software Engineer Intern</b> · Knowledge Spatial · Gurugram<br/><small>Jul 2025 – Dec 2025</small>
+</p>
+<ul>
+<li>MERN and GIS technologies</li>
+<li>Map-based features</li>
+</ul>
+<p>
+<b>MERN Stack Developer</b> · Kushel Digi Solutions · Noida Sector
+            63 · Full-time<br/><small>Mar 2025 – Jun 2025</small>
+</p>
+<ul>
+<li>Custom GrapesJS drag-and-drop web page editor</li>
+<li>Reusable components, custom blocks and responsive styling</li>
+</ul>
+<p>
+<b>MERN Stack Trainee</b> · S.O Infotech Private Limited<br/><small>Dec 2024 – May 2025</small>
+</p>
+<ul>
+<li>MERN training and hands-on development</li>
+<li>Full-stack applications and REST APIs</li>
+</ul>
+<p>
+<b>Node.js Full Stack Intern</b> · S.O Infotech (P) Ltd · Noida<br/><small>Aug 2024 – Feb 2025</small>
+</p>
+<ul>
+<li>Node.js full-stack internship</li>
+</ul>
+</details>
+<details class="rs" open="">
+<summary>Skills</summary>
+<ul>
+<li>
+<b>Languages:</b> JavaScript (ES6+), TypeScript, HTML5, CSS3
+            </li>
+<li>
+<b>Frontend:</b> React.js, Next.js, Redux Toolkit, Redux-Saga,
+              React Router, Tailwind CSS, MUI, Bootstrap, EJS, Framer Motion,
+              SvelteKit
+            </li>
+<li>
+<b>Backend:</b> Node.js, Express.js, JWT Authentication,
+              Nodemailer, MVC Architecture
+            </li>
+<li><b>Databases:</b> MongoDB, PostgreSQL, MySQL, PostGIS</li>
+<li><b>Storage &amp; Media:</b> Cloudinary, Multer</li>
+<li>
+<b>Architecture:</b> SaaS, CMS, Admin Panels, RESTful API Design
+            </li>
+<li><b>Integrations:</b> OAuth 2.0, Third-Party REST APIs</li>
+<li>
+<b>Tools &amp; Deployment:</b> Git/GitHub, Docker, Vercel,
+              Netlify, Render, Hostinger, Railway
+            </li>
+<li><b>GIS:</b> GIS, QGIS, map-based applications</li>
+</ul>
+</details>
+<details class="rs" open="">
+<summary>Projects</summary>
+<p>
+<b>ShopSphere</b>: E-commerce web application.
+            <i>(React.js, Redux Toolkit, Redux-Saga, Swiper)</i>
+</p>
+<p>
+<b>BabyCare</b>: Kidz School web application built with the MERN
+            stack. <i>(MongoDB, Express, React, Node.js)</i>
+</p>
+<p>
+<b>Weather App</b>: Weather app with real-time updates and
+            responsive UI. <i>(React.js, Weather API)</i>
+<a class="" href="https://weatherapp-one-iota.vercel.app/" rel="noopener" target="_blank">Live ↗</a>
+</p>
+<p>
+<b>GreenCart</b>: Online shopping and delivery web application.
+            <i>(MongoDB, Express, React, Node.js)</i>
+<a class="" href="https://greencart-frontend-neon.vercel.app/" rel="noopener" target="_blank">Live ↗</a>
+</p>
+<p>
+<b>Wanderlust</b>: Travel booking web application with a modern UI.
+            <i>(MongoDB, Express, React, Node.js)</i>
+<a class="" href="https://wonderlust-1p95.onrender.com/" rel="noopener" target="_blank">Live ↗</a>
+</p>
+</details>
+<details class="rs" open="">
+<summary>Education</summary>
+<p>
+<b>B.Tech, Computer Science</b> · Apollo Institute of Technology,
+            Kanpur · AKTU · CGPA 7.5<br/><small>Aug 2020 – Aug 2024</small>
+</p>
+<ul>
+<li>Coding and programming, web development, technical events</li>
+<li>MERN projects with REST APIs and responsive UI</li>
+</ul>
+<p>
+<b>Intermediate, Science (PCM)</b> · Srikant Babu Bindu Singh Higher
+            Senior Secondary School · 60%<br/><small>Mar 2017 – Mar 2019</small>
+</p>
+<ul>
+<li>
+              Science and technical activities, project work, sports and
+              cultural activities
+            </li>
+</ul>
+</details>
+<details class="rs" open="">
+<summary>Achievements</summary>
+<ul>
+<li>
+              Diagnosed and resolved complex production bugs, improving
+              performance and stability
+            </li>
+<li>
+              Owned key modules end-to-end, from development through deployment
+            </li>
+<li>
+              Collaborated with cross-functional teams to deliver on schedule
+            </li>
+</ul>
+</details>
+</div>
+<button class="btn fill" id="cp" type="button">Copy resume text</button>
+<span id="cm" role="status"></span>
+<details class="acc">
+<summary>📄 View original resume</summary>
+<img alt="Original one-page resume of Bihari Kumar Rawat" class="art" src="images/bihari-kumar-rawat-resume.jpg"/>
+</details>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<form class="cf">
+<h3>Send me a message</h3>
+<label for="c-name">Name</label><input autocomplete="name" id="c-name" maxlength="60" name="name" required=""/><label for="c-phone">Phone</label><input autocomplete="tel" id="c-phone" name="phone" pattern="[0-9+ ]{10,15}" required="" title="10 to 15 digits" type="tel"/><label for="c-email">Email</label><input autocomplete="email" id="c-email" name="email" required="" type="email"/><label for="c-msg">Message</label><textarea id="c-msg" maxlength="500" name="msg" rows="3"></textarea>
+<div>
+<a class="btn fill wa" href="https://wa.me/919262645718" rel="noopener" target="_blank">Send on WhatsApp</a>
+<a class="btn gm" href="https://mail.google.com/mail/?view=cm&amp;to=biharikumarrawat123@gmail.com" rel="noopener" target="_blank">Send by Gmail</a>
+</div>
+<small>Your app opens with the message filled in. Press Send there to
+          deliver it.</small>
+</form>
+<article>
+<p>Gurugram, 122022, Haryana</p>
+<p>
+          Email:
+          <a href="mailto:biharikumarrawat123@gmail.com">biharikumarrawat123@gmail.com</a><br/>Phone: <a href="tel:+919262645718">+91 92626 45718</a>
+</p>
+<a class="btn" href="https://www.linkedin.com/in/bihari-kumar-rawat-devp/" rel="noopener" target="_blank">LinkedIn ↗</a>
+<a class="btn" href="https://github.com/bihari-ux?tab=repositories" rel="noopener" target="_blank">GitHub ↗</a>
+</article>
+<h2 style="margin-top: 28px">Follow me</h2>
+<div class="soc">
+<a aria-label="GitHub" href="https://github.com/bihari-ux" rel="noopener" style="--b: #6e7681" target="_blank" title="GitHub"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 496 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg><span>GitHub</span></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/bihari-kumar-rawat-devp/" rel="noopener" style="--b: #0a66c2" target="_blank" title="LinkedIn"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg><span>LinkedIn</span></a><a aria-label="Instagram" href="https://www.instagram.com/babu_brand_143/" rel="noopener" style="--b: #d62976" target="_blank" title="Instagram"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><span>Instagram</span></a><a aria-label="Facebook" href="https://www.facebook.com/biharikumar.rawat.3" rel="noopener" style="--b: #1877f2" target="_blank" title="Facebook"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg><span>Facebook</span></a>
+</div>
+</section>
+<dialog id="lb">
+<img alt=""/><button class="btn" type="button">Close</button>
+</dialog>
+<footer>
+<div class="soc">
+<a aria-label="GitHub" href="https://github.com/bihari-ux" rel="noopener" style="--b: #6e7681" target="_blank" title="GitHub"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 496 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg><span>GitHub</span></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/bihari-kumar-rawat-devp/" rel="noopener" style="--b: #0a66c2" target="_blank" title="LinkedIn"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg><span>LinkedIn</span></a><a aria-label="Instagram" href="https://www.instagram.com/babu_brand_143/" rel="noopener" style="--b: #d62976" target="_blank" title="Instagram"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><span>Instagram</span></a><a aria-label="Facebook" href="https://www.facebook.com/biharikumar.rawat.3" rel="noopener" style="--b: #1877f2" target="_blank" title="Facebook"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
+<path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg><span>Facebook</span></a>
+</div>
+<small>© 2026 <span class="name">Bihari Kumar Rawat</span></small>
+</footer>
+<script src="script.js"></script>
 </body>
-
 </html>
